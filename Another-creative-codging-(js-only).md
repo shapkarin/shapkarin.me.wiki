@@ -6,7 +6,7 @@ https://github.com/user-attachments/assets/9e400cf0-ef57-4e76-a765-71c292b81ded
 
 https://github.com/user-attachments/assets/6a281ebf-6ed5-4ecf-93e1-b6373fe19b1e
 
-https://github.com/user-attachments/assets/8c44bf5c-9597-4f18-8975-f78147af424e
+<img width="600" height="604" alt="ezgif-49cf3b6e78f14cab" src="https://github.com/user-attachments/assets/dfcd3671-e43a-46fb-b4f3-e1a1a335a47f" />
 
 https://github.com/user-attachments/assets/0e3d4607-1799-427e-9b5b-b412b86da609
 
